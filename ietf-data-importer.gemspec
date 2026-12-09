@@ -21,7 +21,7 @@ Gem::Specification.new do |spec|
   spec.license       = "BSD-2-Clause"
   spec.required_ruby_version = Gem::Requirement.new(">= 3.0.0")
 
-  spec.add_dependency "lutaml-model", "~> 0.8"
+  spec.add_dependency "lutaml", "~> 0.12.0"
   spec.add_dependency "nokogiri", "~> 1.19"
   spec.add_dependency "thor", "~> 1.0"
   spec.add_dependency "yaml"
